@@ -1,0 +1,12 @@
+{
+  "name": "evanboerchers-marketplace",
+  "owner": {
+    "name": "evanboerchers"
+  },
+  "metadata": {
+    "description": "Personal Claude Code plugin marketplace",
+    "version": "1.0.0",
+    "pluginRoot": "./plugins"
+  },
+  "plugins": []
+}
