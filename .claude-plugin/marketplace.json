@@ -8,5 +8,12 @@
     "version": "1.0.0",
     "pluginRoot": "./plugins"
   },
-  "plugins": []
+  "plugins": [
+    {
+      "name": "bitbucket-cli",
+      "source": "./plugins/bitbucket-cli",
+      "description": "Interact with Bitbucket via the bb CLI tool — manage repos, PRs, pipelines, issues, and more.",
+      "version": "1.0.0"
+    }
+  ]
 }
